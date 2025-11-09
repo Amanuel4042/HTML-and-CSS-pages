@@ -1,0 +1,259 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f8fafc;
+  min-height: 100vh;
+  font-family: 'Inter', Arial, sans-serif;
+  color: #1e293b;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 16px 60px;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.logo::before {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  border-radius: 5px;
+  margin-right: 8px;
+}
+
+.navlink {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.navlink a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navlink a:hover {
+  color: #2563eb;
+}
+
+.navlink img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+
+.calendar-page {
+  background-color: #f8fafc;
+  padding: 40px 60px;
+}
+
+
+.calendar-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.calendar-left {
+  flex: 1.6;
+}
+
+.calendar-left h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.subtext {
+  color: #64748b;
+  margin-top: 4px;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}
+
+
+.calendar-box {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 20px;
+}
+
+.days-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-weight: 500;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.dates {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  gap: 8px;
+}
+
+.dates span {
+  padding: 8px 0;
+  border-radius: 50%;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+.dates span.active {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+
+.calendar-right {
+  flex: 0.9;
+}
+
+.upcoming-box {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+}
+
+
+.exam-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.exam-header h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.add-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #1d4ed8;
+}
+
+
+.exam-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+.exam-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fafc; 
+  border-radius: 8px;
+  padding: 10px 12px;
+  border: 1px solid rgba(226,232,240,0.9);
+}
+
+
+.exam-card .left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.exam-card .icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  margin-right: 6px;
+  font-size: 18px;
+}
+
+
+.icon.blue {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.icon.cyan {
+  background-color: #cffafe;
+  color: #06b6d4;
+}
+
+.icon.indigo {
+  background-color: #e0e7ff;
+  color: #4f46e5;
+}
+
+
+.exam-info h3 {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 2px;
+}
+
+.exam-info p {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+
+.exam-card .menu {
+  color: #94a3b8;
+  font-size: 20px;
+  cursor: pointer;
+  padding-left: 8px;
+}

@@ -1,0 +1,186 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f8fafc;
+  min-height: 100vh;
+  font-family: 'Inter', Arial, sans-serif;
+  color: #1e293b;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 16px 60px;
+  border-bottom: 1px solid #e2e8f0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.logo::before {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  border-radius: 5px;
+  margin-right: 8px;
+}
+
+.navlink {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navlink a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navlink a:hover {
+  color: #2563eb;
+}
+
+.navlink img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+
+.topic {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 35px 60px 15px;
+}
+
+.topic h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.Addtask {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.Addtask:hover {
+  background-color: #1d4ed8;
+}
+
+
+.task-nav {
+  padding: 0 60px;
+  position: relative;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.task-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin-bottom: 10px;
+}
+
+.task-nav a {
+  text-decoration: none;
+  color: #64748b;
+  font-weight: 500;
+  padding-bottom: 8px;
+  display: inline-block;
+  position: relative;
+}
+
+.task-nav a:hover,
+.task-nav a.active {
+  color: #2563eb;
+}
+
+.task-nav a.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 100%;
+  background-color: #2563eb;
+  border-radius: 1px;
+}
+
+
+.container {
+  padding: 30px 60px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.box {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px 25px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  cursor: pointer;
+}
+
+.box:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.box h3 {
+  color: #0f172a;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.box p {
+  color: #475569;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.box p br {
+  display: none;
+}
+
+.box p::before {
+ 
+  display: block;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  margin-top: 6px;
+  font-weight: 500;
+}
